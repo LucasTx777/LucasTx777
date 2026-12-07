@@ -34,7 +34,7 @@ A mesma paleta do site da TX Studio:
 | Branco | `#FFFFFF` | Superfície, cartão |
 | Texto | `#121214` | Texto principal |
 | Cinza | `#6D6D70` | Texto secundário |
-| Dourado | `#C9A227` | Detalhe, Marcos Barber |
+| Dourado | `#C9A227` | Detalhe, Marcos Barbearia |
 | Vinho | `#9B0C0C` | Detalhe, BHRISA |
 
 ## 🛠️ O que eu faço — TX Studio
@@ -71,7 +71,7 @@ Sites diversos, de qualquer funcionalidade, conforme o cliente precisar:
 |---|---|---|
 | **TX Studio** | Site que vende o serviço: apresentação, exemplos, 3 planos e montador de pedido | [txstudioes.github.io/tx-studio](https://txstudioes.github.io/tx-studio/) |
 | **BHRISA — Moda Feminina** | Vitrine com catálogo, carrinho e pedido pelo WhatsApp + painel da dona da loja (produtos, preço, promoção, foto, estoque) | [bhrisa.github.io/BHRISA-VITRINE-ONLINE](https://bhrisa.github.io/BHRISA-VITRINE-ONLINE/) |
-| **Marcos Barber — Barbearia** | Agendamento em 5 etapas, serviços, galeria de trabalhos e área do Marcos para mexer em serviço, produto e foto | [pitu-barbearia.github.io/PITU-Barbearia](https://pitu-barbearia.github.io/PITU-Barbearia/) |
+| **Marcos Barbearia** | Agendamento em 5 etapas, serviços, galeria de trabalhos e área do Marcos para mexer em serviço, produto e foto | [pitu-barbearia.github.io/PITU-Barbearia](https://pitu-barbearia.github.io/PITU-Barbearia/) |
 | **Rainha da Fatia — Doces** | Vitrine de **demonstração (DEMO)** com catálogo e pedido pelo WhatsApp | *Demonstração — link sob consulta* |
 
 O portfólio completo, com a regra de atualização a cada projeto novo, está em [`PORTFOLIO.md`](PORTFOLIO.md).

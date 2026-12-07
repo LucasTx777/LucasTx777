@@ -20,7 +20,7 @@
 - **Repositório:** https://github.com/bhrisa/BHRISA-VITRINE-ONLINE
 - **Status:** no ar. Cor base #9B0C0C.
 
-### 2. Marcos Barber — Barbearia (Maringá, Serra/ES)
+### 2. Marcos Barbearia (Maringá, Serra/ES)
 - **O que é:** site da barbearia do Marcos Vinícius ("Pitu").
 - **O que o site faz:** agendamento em 5 etapas (serviço → data → horário →
   dados → resumo) com pedido preenchido no WhatsApp; galeria "Meus trabalhos"
@@ -44,7 +44,7 @@
 
 ### 4. TX Studio — Site que vende o serviço (Vila Velha/ES)
 - **O que é:** site da TX Studio, a marca do Lucas.
-- **O que o site faz:** apresentação do serviço, exemplos reais (BHRISA e Marcos Barber), 3 planos e montador de pedido.
+- **O que o site faz:** apresentação do serviço, exemplos reais (BHRISA e Marcos Barbearia), 3 planos e montador de pedido.
 - **Tecnologia:** HTML, CSS, JavaScript, GitHub Pages.
 - **Link ao vivo:** https://txstudioes.github.io/tx-studio/
 - **Repositório:** https://github.com/txstudioes/tx-studio
