@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <!-- TX Studio — versão vetorial simples do logo (adaptado do logo original "TX SELECT" enviado pelo Lucas) -->
+  <rect width="1254" height="1254" fill="#000000"/>
+  <!-- círculo fino prateado -->
+  <circle cx="627" cy="627" r="520" fill="none" stroke="#C8C8C8" stroke-width="7"/>
+  <!-- TX branco, bold -->
+  <text x="622" y="764" font-family="Arial, Helvetica, sans-serif" font-size="460" font-weight="700" fill="#FFFFFF" text-anchor="middle">TX</text>
+  <!-- STUDIO espaçado, mesma linha de base do original (y=840) -->
+  <text x="632" y="840" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="400" letter-spacing="28" fill="#FFFFFF" text-anchor="middle">STUDIO</text>
+  <!-- traço laranja sob a 3ª e a 4ª letra, na mesma posição do original -->
+  <rect x="579" y="836" width="110" height="5" fill="#F08829"/>
+</svg>
