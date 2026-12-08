@@ -55,21 +55,19 @@ Sites diversos, de qualquer funcionalidade, conforme o cliente precisar:
 - Preço não informado = **"Consultar valor"**
 - Mobile primeiro: o site nasce para o celular
 
-### Planos
+### Plano
 
 | Plano | A partir de | O que entra |
 |---|---|---|
-| **Vitrine Simples** | R$ 397 | Página única, catálogo ou galeria, botão de WhatsApp |
-| **Site com Agendamento ou Pedido** | R$ 797 | Tudo da vitrine + agendamento em etapas ou carrinho com pedido pelo WhatsApp |
-| **Site + Painel do Dono (ADM)** | R$ 1.297 | Tudo do anterior + área do dono para editar serviços, produtos, preços, fotos e estoque |
+| **Site Completo** | R$ 295 | Vitrine, agendamento em etapas ou carrinho com pedido pelo WhatsApp, e área do dono para editar serviços, produtos, preços, fotos e estoque |
 
-> Preços de lançamento. Preço só é falado quando o cliente pergunta — primeiro eu mostro o exemplo e entendo o que ele precisa.
+> Preço único de teste. Preço só é falado quando o cliente pergunta — primeiro eu mostro o exemplo e entendo o que ele precisa.
 
 ## 💼 Portfólio
 
 | Projeto | O que o site faz | Link |
 |---|---|---|
-| **TX Studio** | Site que vende o serviço: apresentação, exemplos, 3 planos e montador de pedido | [txstudioes.github.io/tx-studio](https://txstudioes.github.io/tx-studio/) |
+| **TX Studio** | Site que vende o serviço: apresentação, exemplos, plano único e montador de pedido | [txstudioes.github.io/tx-studio](https://txstudioes.github.io/tx-studio/) |
 | **BHRISA — Moda Feminina** | Vitrine com catálogo, carrinho e pedido pelo WhatsApp + painel da dona da loja (produtos, preço, promoção, foto, estoque) | [bhrisa.github.io/BHRISA-VITRINE-ONLINE](https://bhrisa.github.io/BHRISA-VITRINE-ONLINE/) |
 | **Marcos Barbearia** | Agendamento em 5 etapas, serviços, galeria de trabalhos e área do Marcos para mexer em serviço, produto e foto | [pitu-barbearia.github.io/PITU-Barbearia](https://pitu-barbearia.github.io/PITU-Barbearia/) |
 | **Rainha da Fatia — Doces** | Vitrine de **demonstração (DEMO)** com catálogo e pedido pelo WhatsApp | *Demonstração — link sob consulta* |

@@ -44,12 +44,12 @@
 
 ### 4. TX Studio — Site que vende o serviço (Vila Velha/ES)
 - **O que é:** site da TX Studio, a marca do Lucas.
-- **O que o site faz:** apresentação do serviço, exemplos reais (BHRISA e Marcos Barbearia), 3 planos e montador de pedido.
+- **O que o site faz:** apresentação do serviço, exemplos reais (BHRISA e Marcos Barbearia), plano único e montador de pedido.
 - **Tecnologia:** HTML, CSS, JavaScript, GitHub Pages.
 - **Link ao vivo:** https://txstudioes.github.io/tx-studio/
 - **Repositório:** https://github.com/txstudioes/tx-studio
 - **Organização:** https://github.com/txstudioes
-- **Status:** no ar desde 07/12/2026, com preços de lançamento R$ 397 / R$ 797 / R$ 1.297. Paleta: laranja #E85D10, preto #0B0B0C, off-white #F6F6F4.
+- **Status:** no ar desde 07/12/2026, com preço único de teste R$ 295. Paleta: laranja #E85D10, preto #0B0B0C, off-white #F6F6F4.
 
 ## Projetos em andamento
 
